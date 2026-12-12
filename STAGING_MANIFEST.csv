@@ -1,0 +1,98 @@
+staged_path,status,original_source_path,notes
+.gitignore,retained from existing staging,existing staging copy,Carried forward unchanged.
+CITATION.cff,new in this release task,,Created within the existing staging directory.
+LICENSE,new in this release task,,Created within the existing staging directory.
+LICENSE_STATUS.md,existing staging file modified for this release,existing staging copy,Only the staging copy was modified.
+README.md,existing staging file modified for this release,README.md,Only the staging copy was modified.
+RELEASE_CHANGELOG.md,new in this release task,,Created within the existing staging directory.
+STAGING_MANIFEST.md,existing staging file modified for this release,existing staging copy,Only the staging copy was modified.
+archive/historical_pipeline/README.md,retained from existing staging,existing staging copy,Carried forward unchanged.
+archive/historical_pipeline/build_master.py,retained from existing staging,existing staging copy,Carried forward unchanged.
+archive/historical_pipeline/integrate_master.py,retained from existing staging,existing staging copy,Carried forward unchanged.
+archive/historical_tests/README.md,retained from existing staging,existing staging copy,Carried forward unchanged.
+archive/historical_tests/test_pipeline.py,retained from existing staging,existing staging copy,Carried forward unchanged.
+archive/historical_tests/test_validation.py,retained from existing staging,existing staging copy,Carried forward unchanged.
+data/README.md,existing staging file modified for this release,existing staging copy,Only the staging copy was modified.
+data/metadata/additional_retrieval_log_2026-12-12.json,existing staging file modified for this release,data/metadata/additional_retrieval_log_2026-12-12.json,Only the staging copy was modified.
+data/metadata/complete_master_build_summary_2026-12-12.json,existing staging file modified for this release,data/metadata/complete_master_build_summary_2026-12-12.json,Only the staging copy was modified.
+data/metadata/complete_master_raw_dataset_inventory.csv,existing staging file modified for this release,data/metadata/complete_master_raw_dataset_inventory.csv,Only the staging copy was modified.
+data/metadata/complete_master_retrieval_log_2026-12-12.json,existing staging file modified for this release,data/metadata/complete_master_retrieval_log_2026-12-12.json,Only the staging copy was modified.
+data/metadata/complete_master_validation_2026-12-12.json,existing staging file modified for this release,data/metadata/complete_master_validation_2026-12-12.json,Only the staging copy was modified.
+data/metadata/oecd_extended_retrieval_log_2026-12-12.json,existing staging file modified for this release,data/metadata/oecd_extended_retrieval_log_2026-12-12.json,Only the staging copy was modified.
+data/metadata/retrieval_log_official_sources_2026-12-12.json,existing staging file modified for this release,data/metadata/retrieval_log_official_sources_2026-12-12.json,Only the staging copy was modified.
+data/metadata/source_registry.csv,existing staging file modified for this release,existing staging copy,Only the staging copy was modified.
+database/README.md,retained from existing staging,existing staging copy,Carried forward unchanged.
+documentation/data_dictionary.csv,existing staging file modified for this release,documentation/data_dictionary.csv,Only the staging copy was modified.
+documentation/final_source_bibliography.md,existing staging file modified for this release,documentation/final_source_bibliography.md,Only the staging copy was modified.
+documentation/indicator_codes.txt,existing staging file modified for this release,existing staging copy,Only the staging copy was modified.
+documentation/release_validation.md,existing staging file modified for this release,existing staging copy,Only the staging copy was modified.
+outputs/figures/phase1_demographic_trends.png,retained from existing staging,outputs/figures/phase1_demographic_trends.png,Carried forward unchanged.
+outputs/figures/phase1_workforce_comparison.png,retained from existing staging,outputs/figures/phase1_workforce_comparison.png,Carried forward unchanged.
+outputs/figures/phase2_occupational_trends.png,existing staging file modified for this release,outputs/figures/phase2_occupational_trends.png,Only the staging copy was modified.
+outputs/figures/phase2_regional_comparison.png,existing staging file modified for this release,outputs/figures/phase2_regional_comparison.png,Only the staging copy was modified.
+outputs/figures/phase3_education_trends.png,retained from existing staging,outputs/figures/phase3_education_trends.png,Carried forward unchanged.
+outputs/figures/phase3_skills_comparison.png,retained from existing staging,outputs/figures/phase3_skills_comparison.png,Carried forward unchanged.
+outputs/figures/phase4_productivity_comparison.png,retained from existing staging,outputs/figures/phase4_productivity_comparison.png,Carried forward unchanged.
+outputs/figures/phase4_sectoral_performance.png,retained from existing staging,outputs/figures/phase4_sectoral_performance.png,Carried forward unchanged.
+outputs/tables/phase1_demographic_trends.csv,retained from existing staging,outputs/tables/phase1_demographic_trends.csv,Carried forward unchanged.
+outputs/tables/phase1_workforce_comparison.csv,retained from existing staging,outputs/tables/phase1_workforce_comparison.csv,Carried forward unchanged.
+outputs/tables/phase2_occupation_pressure.csv,existing staging file modified for this release,outputs/tables/phase2_occupation_pressure.csv,Only the staging copy was modified.
+outputs/tables/phase2_occupational_trends.csv,existing staging file modified for this release,outputs/tables/phase2_occupational_trends.csv,Only the staging copy was modified.
+outputs/tables/phase2_regional_comparison.csv,existing staging file modified for this release,outputs/tables/phase2_regional_comparison.csv,Only the staging copy was modified.
+outputs/tables/phase3_digital_skills.csv,retained from existing staging,outputs/tables/phase3_digital_skills.csv,Carried forward unchanged.
+outputs/tables/phase3_education_trends.csv,retained from existing staging,outputs/tables/phase3_education_trends.csv,Carried forward unchanged.
+outputs/tables/phase3_labour_market_alignment.csv,existing staging file modified for this release,outputs/tables/phase3_labour_market_alignment.csv,Only the staging copy was modified.
+outputs/tables/phase3_training_participation.csv,existing staging file modified for this release,outputs/tables/phase3_training_participation.csv,Only the staging copy was modified.
+outputs/tables/phase4_productivity.csv,retained from existing staging,outputs/tables/phase4_productivity.csv,Carried forward unchanged.
+outputs/tables/phase4_sectoral_performance.csv,retained from existing staging,outputs/tables/phase4_sectoral_performance.csv,Carried forward unchanged.
+outputs/tables/phase4_wages_labour_costs.csv,retained from existing staging,outputs/tables/phase4_wages_labour_costs.csv,Carried forward unchanged.
+report/Austria_Final_Report_Public.pdf,new in this release task,,Created within the existing staging directory.
+reports/complete_master_quality_report.md,existing staging file modified for this release,reports/complete_master_quality_report.md,Only the staging copy was modified.
+reports/executive_summary.md,retained from existing staging,reports/executive_summary.md,Carried forward unchanged.
+reports/final_research_paper.md,existing staging file modified for this release,reports/final_research_paper.md,Only the staging copy was modified.
+reports/historical/README.md,retained from existing staging,existing staging copy,Carried forward unchanged.
+reports/historical/data_quality_report_early_master.md,retained from existing staging,existing staging copy,Carried forward unchanged.
+reports/historical/data_source_registry_retry_2026-12-12.csv,retained from existing staging,existing staging copy,Carried forward unchanged.
+reports/historical/final_execution_report_2026-12-12.md,retained from existing staging,existing staging copy,Carried forward unchanged.
+reports/historical/integration_row_counts_early_master.json,retained from existing staging,existing staging copy,Carried forward unchanged.
+reports/historical/methodology_initial_failed_retrieval.md,retained from existing staging,existing staging copy,Carried forward unchanged.
+reports/historical/methodology_retry_early_master.md,retained from existing staging,existing staging copy,Carried forward unchanged.
+reports/historical/retrieval_pilots/data_retrieval_pilot.json,retained from existing staging,existing staging copy,Carried forward unchanged.
+reports/historical/retrieval_pilots/data_retrieval_pilot_initial.md,retained from existing staging,existing staging copy,Carried forward unchanged.
+reports/historical/retrieval_pilots/data_retrieval_pilot_retry.md,retained from existing staging,existing staging copy,Carried forward unchanged.
+reports/historical/retrieval_pilots/data_source_registry_prior_attempt.csv,retained from existing staging,existing staging copy,Carried forward unchanged.
+reports/historical/retrieval_pilots/pilot_dataset_inventory.csv,retained from existing staging,existing staging copy,Carried forward unchanged.
+reports/historical/retrieval_pilots/pilot_retry_manifest.json,retained from existing staging,existing staging copy,Carried forward unchanged.
+reports/historical/retrieval_pilots/pilot_values_retry.csv,retained from existing staging,existing staging copy,Carried forward unchanged.
+reports/historical/retrieval_pilots/retrieval_log_early_master.json,retained from existing staging,existing staging copy,Carried forward unchanged.
+reports/historical/retrieval_pilots/retrieval_log_initial.json,retained from existing staging,existing staging copy,Carried forward unchanged.
+reports/limitations_and_future_research.md,existing staging file modified for this release,reports/limitations_and_future_research.md,Only the staging copy was modified.
+reports/phase1_demographic_analysis.md,retained from existing staging,reports/phase1_demographic_analysis.md,Carried forward unchanged.
+reports/phase2_occupational_analysis.md,existing staging file modified for this release,reports/phase2_occupational_analysis.md,Only the staging copy was modified.
+reports/phase3_education_skills_analysis.md,existing staging file modified for this release,reports/phase3_education_skills_analysis.md,Only the staging copy was modified.
+reports/phase4_economic_implications.md,existing staging file modified for this release,reports/phase4_economic_implications.md,Only the staging copy was modified.
+reports/research_methodology.md,existing staging file modified for this release,reports/research_methodology.md,Only the staging copy was modified.
+requirements-dev.txt,retained from existing staging,existing staging copy,Carried forward unchanged.
+requirements.txt,retained from existing staging,requirements.txt,Carried forward unchanged.
+scripts/build_public_report_pdf.py,new in this release task,,Created within the existing staging directory.
+scripts/initialize_database.py,retained from existing staging,existing staging copy,Carried forward unchanged.
+scripts/validate_canonical_parquet.py,retained from existing staging,existing staging copy,Carried forward unchanged.
+sql/analysis_queries.sql,retained from existing staging,existing staging copy,Carried forward unchanged.
+sql/phase1_demographic_workforce.sql,retained from existing staging,existing staging copy,Carried forward unchanged.
+sql/phase2_occupational_analysis.sql,retained from existing staging,sql/phase2_occupational_analysis.sql,Carried forward unchanged.
+sql/phase3_education_skills.sql,existing staging file modified for this release,sql/phase3_education_skills.sql,Only the staging copy was modified.
+sql/phase4_economic_implications.sql,retained from existing staging,sql/phase4_economic_implications.sql,Carried forward unchanged.
+src/analysis/phase1_demographic_analysis.py,retained from existing staging,existing staging copy,Carried forward unchanged.
+src/analysis/phase2_occupational_analysis.py,existing staging file modified for this release,src/analysis/phase2_occupational_analysis.py,Only the staging copy was modified.
+src/analysis/phase3_education_skills_analysis.py,existing staging file modified for this release,src/analysis/phase3_education_skills_analysis.py,Only the staging copy was modified.
+src/analysis/phase4_economic_implications.py,existing staging file modified for this release,src/analysis/phase4_economic_implications.py,Only the staging copy was modified.
+src/processing/build_complete_dictionary.py,existing staging file modified for this release,src/processing/build_complete_dictionary.py,Only the staging copy was modified.
+src/processing/build_complete_master.py,existing staging file modified for this release,src/processing/build_complete_master.py,Only the staging copy was modified.
+src/processing/build_complete_metadata.py,existing staging file modified for this release,src/processing/build_complete_metadata.py,Only the staging copy was modified.
+src/processing/build_registry.py,retained from existing staging,src/processing/build_registry.py,Carried forward unchanged.
+src/processing/export_complete_parquet.py,retained from existing staging,src/processing/export_complete_parquet.py,Carried forward unchanged.
+src/retrieval/eurostat.py,retained from existing staging,src/retrieval/eurostat.py,Carried forward unchanged.
+src/retrieval/official_sources.py,retained from existing staging,src/retrieval/official_sources.py,Carried forward unchanged.
+tests/test_complete_master_external.py,retained from existing staging,existing staging copy,Carried forward unchanged.
+tests/test_release_artifacts.py,existing staging file modified for this release,existing staging copy,Only the staging copy was modified.
+data/metadata/wifo_retrieval_log_2026-12-12.json,removed from staging,data/metadata/wifo_retrieval_log_2026-12-12.json,WIFO-specific retrieval metadata removed; original project source was not changed.

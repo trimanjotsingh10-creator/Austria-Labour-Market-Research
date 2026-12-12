@@ -1,0 +1,12 @@
+{
+  "provider": "OECD",
+  "dataset_id": "DSD_LFS@DF_IALFS_LF_WAP_Q, v1.0",
+  "source_url": "https://sdmx.oecd.org/public/rest/v1/data/OECD.SDD.TPS,DSD_LFS@DF_IALFS_LF_WAP_Q,1.0/all?startPeriod=2015-Q1&endPeriod=2025-Q4&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+  "retrieval_date": "2026-12-12",
+  "http_status": 200,
+  "status": "retrieved",
+  "raw_path": "data/raw/network_pilot/oecd_lfs_participation_2015q1_2025q4.csv",
+  "stored_bytes": 45324001,
+  "stored_sha256": "2b5706e6e70b727332077eb9a386a0a5a6e3bf0d37ef4faac956b5d0dadb3139",
+  "notes": "OECD source dataflow metadata retained; observation counts and numerical observations are not distributed."
+}

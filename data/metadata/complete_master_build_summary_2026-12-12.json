@@ -1,0 +1,50 @@
+{
+  "output": "data/final/austria_labour_market_complete_master.csv",
+  "records": 5673968,
+  "indicators": 94,
+  "country_codes": [
+    "AT",
+    "CH",
+    "DE",
+    "EU27_2020"
+  ],
+  "year_min": 2015,
+  "year_max": 2070,
+  "providers": [
+    "Eurostat",
+    "Statistik Austria",
+    "AMS",
+    "OECD",
+    "Derived from Eurostat"
+  ],
+  "source_datasets": [
+    "DSD_LFS@DF_IALFS_LF_WAP_Q",
+    "OGD_ake100_hvd_ogdonly_HVD_ALQUO_1",
+    "OGD_ake101_hvd_ogdonly_HVD_ETQUOTE_1",
+    "OGD_bevstandjbab2002_BevStand_2025",
+    "cfe25c2336d833e7e053c630070a709e",
+    "cfe2ff7e9ad53c1ee053c630070ab129",
+    "demo_pjanbroad",
+    "edat_lfse_03",
+    "isoc_sk_dskl_i21",
+    "jvs_a_rate_r2",
+    "lfsi_emp_a",
+    "migr_emi1ctz",
+    "migr_imm1ctz",
+    "nama_10_a64",
+    "nama_10_a64 + nama_10_a64_e",
+    "nama_10_a64_e",
+    "nama_10_gdp",
+    "nama_10_lp_ulc",
+    "proj_23np",
+    "trng_lfse_01",
+    "une_rt_a"
+  ],
+  "projection_records": 116,
+  "exact_duplicate_rows": 0,
+  "derived_formula_rows_recomputed": 1471,
+  "derived_formula_errors": 0,
+  "csv_bytes": 1743770200,
+  "parquet_bytes": 17558092,
+  "publication_note": "Per-indicator and source-specific count detail is omitted from the public release. The canonical complete master is not distributed."
+}

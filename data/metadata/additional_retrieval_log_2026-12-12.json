@@ -1,0 +1,204 @@
+[
+  {
+    "provider": "Eurostat",
+    "dataset_id": "nama_10_a64",
+    "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64?lang=en&freq=A&na_item=B1G&unit=CLV20_MEUR&nace_r2=TOTAL&nace_r2=A&nace_r2=B-E&nace_r2=F&nace_r2=G-I&nace_r2=J&nace_r2=K&nace_r2=L&nace_r2=M_N&nace_r2=O-Q&nace_r2=R-U&geo=AT&geo=DE&geo=CH&geo=EU27_2020&time=2015&time=2016&time=2017&time=2018&time=2019&time=2020&time=2021&time=2022&time=2023&time=2024&time=2025",
+    "retrieval_date": "2026-12-12",
+    "http_status": 200,
+    "status": "retrieved",
+    "raw_path": "data/raw/eurostat/nama_10_a64_selected.json",
+    "stored_bytes": 11458,
+    "stored_sha256": "e6a748a9491fc36d77b3e1720600df5190ee2e5419f9f3f0e265389da0468097",
+    "non_missing_cells": 473,
+    "dimensions": [
+      "freq",
+      "unit",
+      "nace_r2",
+      "na_item",
+      "geo",
+      "time"
+    ],
+    "size": [
+      1,
+      1,
+      11,
+      1,
+      4,
+      11
+    ]
+  },
+  {
+    "provider": "Eurostat",
+    "dataset_id": "nama_10_a64_e",
+    "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a64_e?lang=en&freq=A&na_item=EMP_DC&unit=THS_PER&nace_r2=TOTAL&nace_r2=A&nace_r2=B-E&nace_r2=F&nace_r2=G-I&nace_r2=J&nace_r2=K&nace_r2=L&nace_r2=M_N&nace_r2=O-Q&nace_r2=R-U&geo=AT&geo=DE&geo=CH&geo=EU27_2020&time=2015&time=2016&time=2017&time=2018&time=2019&time=2020&time=2021&time=2022&time=2023&time=2024&time=2025",
+    "retrieval_date": "2026-12-12",
+    "http_status": 200,
+    "status": "retrieved",
+    "raw_path": "data/raw/eurostat/nama_10_a64_e_selected.json",
+    "stored_bytes": 10843,
+    "stored_sha256": "bb0a069f85d12f0e3c2e9ff6a00c25259e603657abf2065bda84b6bbff4cb00e",
+    "non_missing_cells": 484,
+    "dimensions": [
+      "freq",
+      "unit",
+      "nace_r2",
+      "na_item",
+      "geo",
+      "time"
+    ],
+    "size": [
+      1,
+      1,
+      11,
+      1,
+      4,
+      11
+    ]
+  },
+  {
+    "provider": "Eurostat",
+    "dataset_id": "nama_10_lp_ulc",
+    "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?lang=en&freq=A&na_item=D1_SAL_PER&na_item=RLPR_PER&unit=EUR&unit=I20&geo=AT&geo=DE&geo=CH&geo=EU27_2020&time=2015&time=2016&time=2017&time=2018&time=2019&time=2020&time=2021&time=2022&time=2023&time=2024&time=2025",
+    "retrieval_date": "2026-12-12",
+    "http_status": 200,
+    "status": "retrieved",
+    "raw_path": "data/raw/eurostat/nama_10_lp_ulc_selected.json",
+    "stored_bytes": 4378,
+    "stored_sha256": "9cb426e4fa6057c2da2bfd89fe9ff67dce754ae8b9ac300c97897ee488b5904c",
+    "non_missing_cells": 88,
+    "dimensions": [
+      "freq",
+      "unit",
+      "na_item",
+      "geo",
+      "time"
+    ],
+    "size": [
+      1,
+      2,
+      2,
+      4,
+      11
+    ]
+  },
+  {
+    "provider": "Eurostat",
+    "dataset_id": "trng_lfse_01",
+    "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/trng_lfse_01?lang=en&freq=A&unit=PC&sex=T&age=Y25-64&geo=AT&geo=DE&geo=CH&geo=EU27_2020&time=2015&time=2016&time=2017&time=2018&time=2019&time=2020&time=2021&time=2022&time=2023&time=2024&time=2025",
+    "retrieval_date": "2026-12-12",
+    "http_status": 200,
+    "status": "retrieved",
+    "raw_path": "data/raw/eurostat/trng_lfse_01_selected.json",
+    "stored_bytes": 3523,
+    "stored_sha256": "555c3422ebd6025932610080ba615ef5c4833a7dee699d07736d17e0dcaed552",
+    "non_missing_cells": 44,
+    "dimensions": [
+      "freq",
+      "unit",
+      "sex",
+      "age",
+      "geo",
+      "time"
+    ],
+    "size": [
+      1,
+      1,
+      1,
+      1,
+      4,
+      11
+    ]
+  },
+  {
+    "provider": "Eurostat",
+    "dataset_id": "migr_imm1ctz",
+    "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_imm1ctz?lang=en&freq=A&citizen=TOTAL&agedef=COMPLET&age=TOTAL&unit=NR&sex=T&geo=AT&geo=DE&geo=CH&geo=EU27_2020&time=2015&time=2016&time=2017&time=2018&time=2019&time=2020&time=2021&time=2022&time=2023&time=2024&time=2025",
+    "retrieval_date": "2026-12-12",
+    "http_status": 200,
+    "status": "retrieved",
+    "raw_path": "data/raw/eurostat/migr_imm1ctz_selected.json",
+    "stored_bytes": 4092,
+    "stored_sha256": "cb050c7144326f299ef6578492fb37c6c772c7ac8de5ad326f064d3b71611432",
+    "non_missing_cells": 40,
+    "dimensions": [
+      "freq",
+      "citizen",
+      "agedef",
+      "age",
+      "unit",
+      "sex",
+      "geo",
+      "time"
+    ],
+    "size": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      4,
+      10
+    ]
+  },
+  {
+    "provider": "Eurostat",
+    "dataset_id": "migr_emi1ctz",
+    "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_emi1ctz?lang=en&freq=A&citizen=TOTAL&agedef=COMPLET&age=TOTAL&unit=NR&sex=T&geo=AT&geo=DE&geo=CH&geo=EU27_2020&time=2015&time=2016&time=2017&time=2018&time=2019&time=2020&time=2021&time=2022&time=2023&time=2024&time=2025",
+    "retrieval_date": "2026-12-12",
+    "http_status": 200,
+    "status": "retrieved",
+    "raw_path": "data/raw/eurostat/migr_emi1ctz_selected.json",
+    "stored_bytes": 4120,
+    "stored_sha256": "8238d4d4bbd25fadd8eb86dac99de3d5ae6f3c7e516f65a33ee54417791bd263",
+    "non_missing_cells": 40,
+    "dimensions": [
+      "freq",
+      "citizen",
+      "agedef",
+      "age",
+      "unit",
+      "sex",
+      "geo",
+      "time"
+    ],
+    "size": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      4,
+      10
+    ]
+  },
+  {
+    "provider": "Eurostat",
+    "dataset_id": "isoc_sk_dskl_i21",
+    "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_sk_dskl_i21?lang=en&freq=A&unit=PC_IND&ind_type=IND_TOTAL&indic_is=I_DSK2_BAB&indic_is=I_DSK2_AB&indic_is=I_DSK2_X&indic_is=I_DSK2_IL_BAB&indic_is=I_DSK2_CC_BAB&indic_is=I_DSK2_DCC_BAB&indic_is=I_DSK2_PS_BAB&indic_is=I_DSK2_SF_BAB&geo=AT&geo=DE&geo=CH&geo=EU27_2020&time=2021&time=2023&time=2025",
+    "retrieval_date": "2026-12-12",
+    "http_status": 200,
+    "status": "retrieved",
+    "raw_path": "data/raw/eurostat/isoc_sk_dskl_i21_selected.json",
+    "stored_bytes": 4918,
+    "stored_sha256": "439b5a9b4e918a45f1ecc3f945607f2dfab5f57dfeeaeb27ebd9e79fff3a12cf",
+    "non_missing_cells": 96,
+    "dimensions": [
+      "freq",
+      "ind_type",
+      "indic_is",
+      "unit",
+      "geo",
+      "time"
+    ],
+    "size": [
+      1,
+      1,
+      8,
+      1,
+      4,
+      3
+    ]
+  }
+]

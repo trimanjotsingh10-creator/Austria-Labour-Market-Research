@@ -1,0 +1,56 @@
+raw_path,file_type,size_bytes,retrieval_status,dataset_id,source_provider,master_record_count,audit_notes
+data/raw/.gitkeep,file,0,"support, catalogue or prior-pilot file",,,0,
+data/raw/ams/AL_Berufe_Nationalitaet_RGS.csv.gz,gz,52022154,retrieved,cfe2ff7e9ad53c1ee053c630070ab129,AMS Austria,4207593,Stored losslessly gzip-compressed; full raw range 2019–2026. Only 2025 integrated due storage. Full raw 2019–2026 observations integrated into complete master.
+data/raw/eurostat/demo_pjanbroad.json,json,6280,retrieved,demo_pjanbroad,Eurostat,260,Successful JSON-stat retrieval; 176 non-missing cells in raw response.
+data/raw/eurostat/edat_lfse_03.json,json,6268,retrieved,edat_lfse_03,Eurostat,216,Successful JSON-stat retrieval; 216 non-missing cells in raw response.
+data/raw/eurostat/isoc_sk_dskl_i21_selected.json,json,4918,retrieved,isoc_sk_dskl_i21,Eurostat,96,
+data/raw/eurostat/jvs_a_rate_r2.json,json,38153,retrieved,jvs_a_rate_r2,Eurostat,2991,Successful JSON-stat retrieval; 2991 non-missing cells in raw response.
+data/raw/eurostat/lfsi_emp_a.json,json,5835,retrieved,lfsi_emp_a,Eurostat,176,Successful JSON-stat retrieval; 176 non-missing cells in raw response.
+data/raw/eurostat/migr_emi1ctz_selected.json,json,4120,retrieved,migr_emi1ctz,Eurostat,40,
+data/raw/eurostat/migr_imm1ctz_selected.json,json,4092,retrieved,migr_imm1ctz,Eurostat,40,
+data/raw/eurostat/nama_10_a64_e_selected.json,json,10843,retrieved,nama_10_a64_e,Eurostat,924,
+data/raw/eurostat/nama_10_a64_selected.json,json,11458,retrieved,nama_10_a64,Eurostat,903,
+data/raw/eurostat/nama_10_gdp.json,json,4002,retrieved,nama_10_gdp,Eurostat,44,Successful JSON-stat retrieval; 44 non-missing cells in raw response.
+data/raw/eurostat/nama_10_lp_ulc_selected.json,json,4378,retrieved,nama_10_lp_ulc,Eurostat,88,
+data/raw/eurostat/proj_23np_population_projections.json,json,4056,retrieved,proj_23np,Eurostat,116,Eurostat BSL population projections; 72 source observations.
+data/raw/eurostat/trng_lfse_01_selected.json,json,3523,retrieved,trng_lfse_01,Eurostat,44,
+data/raw/eurostat/une_rt_a.json,json,4026,retrieved,une_rt_a,Eurostat,44,Successful JSON-stat retrieval; 44 non-missing cells in raw response.
+data/raw/network_pilot/OGD_ake001j_AKEJ_1.csv,csv,348,retrieved; excluded pending definition review,OGD_ake001j_AKEJ_1,Statistik Austria,0,Definition ambiguity is documented in the project source registry.
+data/raw/network_pilot/OGD_ake001j_AKEJ_1.html,html,14765,source catalogue/API discovery material; not an observation dataset,,,0,
+data/raw/network_pilot/OGD_ake100_hvd_ogdonly_HVD_ALQUO_1.csv,csv,139633,retrieved,OGD_ake100_hvd_ogdonly_HVD_ALQUO_1,Statistik Austria,2321,
+data/raw/network_pilot/OGD_ake100_hvd_ogdonly_HVD_ALQUO_1.html,html,16529,source catalogue/API discovery material; not an observation dataset,,,0,
+data/raw/network_pilot/OGD_ake101_hvd_ogdonly_HVD_ETQUOTE_1.csv,csv,270105,retrieved,OGD_ake101_hvd_ogdonly_HVD_ETQUOTE_1,Statistik Austria,9510,
+data/raw/network_pilot/OGD_ake101_hvd_ogdonly_HVD_ETQUOTE_1.html,html,16627,source catalogue/API discovery material; not an observation dataset,,,0,
+data/raw/network_pilot/OGD_bevstandjbab2002_BevStand_2025.csv,csv,18278949,retrieved,OGD_bevstandjbab2002_BevStand_2025,Statistik Austria,393556,
+data/raw/network_pilot/OGD_bevstandjbab2002_BevStand_2025.html,html,19108,source catalogue/API discovery material; not an observation dataset,,,0,
+data/raw/network_pilot/ams_api_single.json,json,4061,"support, catalogue or prior-pilot file",,,0,
+data/raw/network_pilot/ams_api_vacancy_search.json,json,532020,"support, catalogue or prior-pilot file",,,0,
+data/raw/network_pilot/ams_catalog_api.html,html,5122,source catalogue/API discovery material; not an observation dataset,,,0,
+data/raw/network_pilot/ams_js.js,js,7085854,source catalogue/API discovery material; not an observation dataset,,,0,
+data/raw/network_pilot/ams_occupation_catalogue.html,html,5122,source catalogue/API discovery material; not an observation dataset,,,0,
+data/raw/network_pilot/ams_occupational_vacancies_1.csv.gz,gz,11866696,retrieved,cfe25c2336d833e7e053c630070a709e,AMS Austria,1047103,"Stored losslessly gzip-compressed; 929,735 stock rows for 2019–2025 integrated. Retained 2026 monthly observations added; 2019–2025 were already in the original master."
+data/raw/network_pilot/ams_occupational_vacancies_catalogue.json,json,3885,"support, catalogue or prior-pilot file",,,0,
+data/raw/network_pilot/ams_repo_record.json,json,0,"support, catalogue or prior-pilot file",,,0,
+data/raw/network_pilot/ams_search_by_id.json,json,2808,"support, catalogue or prior-pilot file",,,0,
+data/raw/network_pilot/ams_search_vacancy.json,json,1416,"support, catalogue or prior-pilot file",,,0,
+data/raw/network_pilot/ams_unemployed_by_occupation_catalogue.json,json,4440,"support, catalogue or prior-pilot file",,,0,
+data/raw/network_pilot/ams_vacancies_catalogue.html,html,5122,source catalogue/API discovery material; not an observation dataset,,,0,
+data/raw/network_pilot/data_gv_at_app.js,js,7085854,source catalogue/API discovery material; not an observation dataset,,,0,
+data/raw/network_pilot/oecd_dataflow_all.json,json,10490281,"support, catalogue or prior-pilot file",,,,
+data/raw/network_pilot/oecd_lfs_participation_2015q1_2025q4.csv,csv,45324001,retrieved,DSD_LFS@DF_IALFS_LF_WAP_Q,OECD,,Annual and quarterly observations; 2024-Q4 omitted from append because the already integrated 108 rows were verified equal in the full query response. Master column uses the table ID without the API version suffix; the exact version remains in the retrieval log.
+data/raw/network_pilot/oecd_lfs_participation_2024q4.csv,csv,886750,retrieved,"DSD_LFS@DF_IALFS_LF_WAP_Q, v1.0",OECD,,"2,312 raw observations; 108 AT/DE/CH integrated."
+data/raw/network_pilot/stat_catalog.html,html,9762,source catalogue/API discovery material; not an observation dataset,,,0,
+data/raw/network_pilot/stats_catalog_endpoint.html,html,1186757,source catalogue/API discovery material; not an observation dataset,,,0,
+data/raw/network_pilot/stats_formats.html,html,11899,source catalogue/API discovery material; not an observation dataset,,,0,
+data/raw/network_pilot/stats_portal_home.html,html,9762,source catalogue/API discovery material; not an observation dataset,,,0,
+data/raw/network_pilot_2026-12-12/ams_unemployed_by_occupation_partial_first_131072_bytes.csv.part,part,131072,partial/truncated; not used as observation input,,,0,
+data/raw/network_pilot_2026-12-12/eurostat_education_2024.json,json,3397,pilot response; overlapping observations superseded by broader selected source response,,,0,
+data/raw/network_pilot_2026-12-12/eurostat_employment_rate_2024.json,json,3413,pilot response; overlapping observations superseded by broader selected source response,,,0,
+data/raw/network_pilot_2026-12-12/eurostat_employment_rate_dimensions_2024.json,json,3532,pilot response; overlapping observations superseded by broader selected source response,,,0,
+data/raw/network_pilot_2026-12-12/eurostat_population_65plus_2024.json,json,2733,pilot response; overlapping observations superseded by broader selected source response,,,0,
+data/raw/network_pilot_2026-12-12/eurostat_population_broad_0_14_2024.json,json,2735,pilot response; overlapping observations superseded by broader selected source response,,,0,
+data/raw/network_pilot_2026-12-12/eurostat_population_broad_15_64_2024.json,json,2736,pilot response; overlapping observations superseded by broader selected source response,,,0,
+data/raw/network_pilot_2026-12-12/eurostat_population_total_2024.json,json,2720,pilot response; overlapping observations superseded by broader selected source response,,,0,
+data/raw/network_pilot_2026-12-12/eurostat_unemployment_rate_2024.json,json,3229,pilot response; overlapping observations superseded by broader selected source response,,,0,
+data/raw/network_pilot_2026-12-12/eurostat_vacancy_rate_2024.json,json,5540,pilot response; overlapping observations superseded by broader selected source response,,,0,
+data/raw/network_pilot_2026-12-12/pilot_retrieval_attempts.json,json,4225,pilot response; overlapping observations superseded by broader selected source response,,,0,
